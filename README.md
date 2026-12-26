@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Davis AI (Causal, Predictive & Generative AI)](https://dynatrace.com)**  
-
-  Hypermodal AIOps engine combining deterministic causal topology root-cause analysis with Davis CoPilot generative AI to summarize incidents, generate DQL queries, and suggest remediation workflows.
-
-
-
-- **[OpenAI Enterprise](https://openai.com)**  
-
-  Enterprise-grade frontier LLM platform offering SOC 2 compliance, zero data retention, admin controls, and deep reasoning models for incident triage, log analysis, and code/infrastructure automation.
-
-
-
-- **[Anthropic Claude for Enterprise](https://anthropic.com)**  
-
-  High-context enterprise AI platform renowned for agentic coding, complex log/trace reasoning, Model Context Protocol (MCP) tool integrations, and strict enterprise data governance.
-
-
-
-- **[Google Gemini for Google Cloud (Gemini Cloud Assist)](https://google.com)**  
-
-  AI-powered cloud operations assistant integrated across Google Cloud Observability, GKE, and security operations for natural-language log investigation, troubleshooting, and IaC generation.
-
-
-
-- **[Databricks Mosaic AI](https://databricks.com)**  
-
-  Unified enterprise platform for building, governing, and deploying production RAG and agentic AI systems directly over lakehouse observability logs, tickets, and operational telemetry.
-
-
-
-- **[Snowflake Cortex AI](https://snowflake.com)**  
-
-  Fully managed serverless AI and LLM inference layer running SQL/Python functions, Cortex Search, and Analyst agents directly inside Snowflake over IT telemetry and security data.
-
-
-
-- **[Langfuse Cloud](https://langfuse.com)**  
-
-  Managed cloud platform for the open-source Langfuse LLM engineering suite providing distributed prompt tracing, latency/cost analytics, prompt management, and online LLM-as-a-Judge evaluations.
-
-
-
-- **[Braintrust](https://braintrust.dev)**  
-
-  Enterprise AI evaluation, prompt playground, and observability platform enabling engineering teams to benchmark model upgrades, score production traces, and prevent regressions.
-
-
-
-- **[Arize Phoenix Cloud](https://arize.com)**  
-
-  Managed OpenTelemetry-based AI observability and evaluation platform offering trace diagnostics, RAG retrieval relevance scoring, hallucination detection, and dataset curation.
-
-
-
-- **[Galileo](https://rungalileo.io)**  
-
-  AI reliability and evaluation platform delivering real-time hallucination guardrails, RAG attribution metrics, and agentic workflow diagnostics for enterprise AI deployments.
+| Product | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Gemini for Google Cloud (Gemini Cloud Assist)](https://google.com)** | AI-powered cloud operations assistant integrated across Google Cloud Observability, GKE, and security operations for natural-language log investigation, troubleshooting, and IaC generation. | **$30/user/month** (Gemini Enterprise / Cloud Assist seat licensing with pooled org quotas) | **90-day free trial** with **$300 in Google Cloud credits** (no standalone permanent free tier) | **~$2T+ market cap** (~$350B+ annual revenue, Alphabet) |
+| **[OpenAI Enterprise](https://openai.com)** | Enterprise-grade frontier LLM platform offering SOC 2 compliance, zero data retention, admin controls, and deep reasoning models for incident triage, log analysis, and code/infrastructure automation. | **$20/month** (Plus); **$20/seat/mo** annual ($25/mo monthly) for Business; **~$60/seat/mo** est. for Enterprise (min. ~150 seats) | **Free-forever tier ($0/mo):** capped message volumes per rolling few-hour window on baseline models; limited file uploads/tools | **~$300B valuation** |
+| **[Databricks Mosaic AI](https://databricks.com)** | Unified enterprise platform for building, governing, and deploying production RAG and agentic AI systems directly over lakehouse observability logs, tickets, and operational telemetry. | **$0.07 per DBU** (Databricks Unit) for Model Serving & Mosaic AI features | **28-day free trial** with standard cloud sandbox limits (restricted concurrent cluster nodes & GPU slots) | **~$62B valuation** |
+| **[Anthropic Claude for Enterprise](https://anthropic.com)** | High-context enterprise AI platform renowned for agentic coding, complex log/trace reasoning, Model Context Protocol (MCP) tool integrations, and strict enterprise data governance. | **$17/mo** annual ($20/mo monthly) for Pro; **$20/seat/mo** annual for Team; **$20/seat/mo** annual + API token usage for Enterprise (min. 20 seats) | **Free-forever tier ($0/mo):** dynamic message cap resetting on a rolling 5-hour window plus a weekly cap | **~$61.5B valuation** |
+| **[Snowflake Cortex AI](https://snowflake.com)** | Fully managed serverless AI and LLM inference layer running SQL/Python functions, Cortex Search, and Analyst agents directly inside Snowflake over IT telemetry and security data. | **$2.00 per AI Credit** (Global Routing; $2.20 Regional) + **$2.00/credit** Standard Edition | **30-day free trial** with up to **$400 in free usage credits** (ends at 30 days or $400 depletion) | **~$50B+ market cap** (~$3.6B+ annual revenue) |
+| **[Dynatrace Davis AI (Causal, Predictive & Generative AI)](https://dynatrace.com)** | Hypermodal AIOps engine combining deterministic causal topology root-cause analysis with Davis CoPilot generative AI to summarize incidents, generate DQL queries, and suggest remediation workflows. | **$0.01/host-hr** (~$7/mo/host) Foundation; **$0.04/host-hr** (~$29/mo/host) Infrastructure; **$0.01/GiB-hr** (~$58/mo for 8 GiB) Full-Stack APM | **15-day full-access free trial** (no permanent free tier; 30-day post-trial data retention) | **~$15B+ market cap** (~$1.7B+ annual revenue) |
+| **[Arize Phoenix Cloud](https://arize.com)** | Managed OpenTelemetry-based AI observability and evaluation platform offering trace diagnostics, RAG retrieval relevance scoring, hallucination detection, and dataset curation. | **$50/month** (AX Pro: 50,000 spans/mo, 10 GB storage, 30-day retention) | **Free-forever tier (AX Free, $0/mo):** 25,000 spans/mo, 1 GB storage/mo, 15-day retention, unlimited users | **$915M acquisition valuation** (acquired by Dynatrace, Aug 2026) |
+| **[Braintrust](https://braintrust.dev)** | Enterprise AI evaluation, prompt playground, and observability platform enabling engineering teams to benchmark model upgrades, score production traces, and prevent regressions. | **$249/month** (Pro Plan; unlimited users, projects, and datasets) | **Free-forever tier (Starter, $0/mo):** 1 GB processed data/mo (~1M spans), 10,000 scores/mo, 14-day retention, 10 credits/mo | **$800M valuation** (Series B, Feb 2026) |
+| **[Galileo](https://rungalileo.io)** | AI reliability and evaluation platform delivering real-time hallucination guardrails, RAG attribution metrics, and agentic workflow diagnostics for enterprise AI deployments. | **$100/month** billed annually (~$150/mo monthly) for Pro (50,000 traces/mo) | **Free-forever tier ($0/mo):** 5,000 traces/mo, unlimited users & custom evaluations | **$68M raised** (acquired by Cisco/Splunk, May 2026; terms undisclosed) |
+| **[Langfuse Cloud](https://langfuse.com)** | Managed cloud platform for the open-source Langfuse LLM engineering suite providing distributed prompt tracing, latency/cost analytics, prompt management, and online LLM-as-a-Judge evaluations. | **$59/month** (Core Plan) / usage-based units (traces + observations + scores + facets) | **Free-forever tier (Hobby, $0/mo):** 50,000 units/mo, 30-day data retention, up to 2 users | **$4.5M raised** (acquired by ClickHouse; terms undisclosed) |
 
 
 
